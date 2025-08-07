@@ -1,0 +1,2 @@
+# A-Modeling-and-Optimization-Framework-for-Energy-Materials-Mobility-Transition-Nexus
+The following repository contains the codes for the Framework for Energy-Materials-Mobility Transition Nexus. Consisting of two parts of the study to show the framework capabilities. Part 1. Energy-Material Nexus, and Part 2. Energy-Material-Mobility Nexus: Analysis of Texas Mobility Transition Through the Years.
